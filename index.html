@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OxyGrp — Indie App Studio</title>
+  <meta name="description" content="OxyGrp è uno studio indipendente: creiamo app pulite, veloci e rispettose della privacy. Scopri SwipePress, il lettore di notizie RSS verticale 100% on-device." />
+  <meta name="theme-color" content="#09090B" id="meta-theme-color" />
+
+  <!-- Open Graph / Social -->
+  <link rel="canonical" href="https://oxygrp.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://oxygrp.github.io/" />
+  <meta property="og:title" content="OxyGrp — Indie App Studio" />
+  <meta property="og:description" content="App pulite, veloci e senza pubblicità. Scopri la nostra prima app: SwipePress." />
+  <meta property="og:image" content="https://oxygrp.github.io/assets/oxygrp_ox_logo.png" />
+
+  <link rel="icon" type="image/png" href="assets/oxygrp_ox_logo.png" />
+  <link rel="apple-touch-icon" href="assets/oxygrp_ox_logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-indigo"></div>
+    <div class="glow glow-cyan"></div>
+  </div>
+
+  <main class="shell">
+    <!-- Top bar: minimal studio label + live OLED / Grigio Nebbia theme switcher -->
+    <header class="topbar">
+      <span class="studio-pill">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Indie App Studio · IT
+      </span>
+      <button id="theme-toggle" class="theme-btn" type="button" aria-label="Cambia tema scuro o chiaro">
+        <span id="theme-icon" aria-hidden="true">☀</span>
+        <span id="theme-label">Grigio Nebbia</span>
+      </button>
+    </header>
+
+    <!-- OxyGrp Studio Identity Hero -->
+    <section class="hero" aria-label="OxyGrp">
+      <div class="avatar-ring">
+        <img src="assets/oxygrp_ox_logo.png" alt="Logo OxyGrp Monogramma OX" class="avatar-img" width="108" height="108" />
+      </div>
+      <h1 class="brand-title">OxyGrp</h1>
+      <p class="brand-bio">
+        Creiamo app pulite, veloci e rispettose della privacy.<br />
+        Design essenziale, zero pubblicità, zero tracciamento.
+      </p>
+      <div class="ethos-row">
+        <span class="chip">Zero ads</span>
+        <span class="chip">Privacy-first</span>
+        <span class="chip">Offline-first</span>
+      </div>
+    </section>
+
+    <!-- Flagship App Spotlight: SwipePress -->
+    <section class="card app-spotlight" aria-labelledby="swipepress-title">
+      <div class="app-head">
+        <img src="assets/swipepress_icon.png" alt="Icona SwipePress" class="app-icon" width="64" height="64" />
+        <div class="app-meta">
+          <div class="badge-row">
+            <span class="badge badge-indigo">Prima app</span>
+            <span class="badge badge-emerald">Gratis · Android</span>
+          </div>
+          <h2 id="swipepress-title" class="app-name">SwipePress</h2>
+          <p class="app-tagline">Notizie in feed verticale · 100% sul dispositivo</p>
+        </div>
+      </div>
+
+      <p class="app-desc">
+        Scorri le notizie dei tuoi giornali e blog preferiti senza cookie banner né scroll infinito:
+        <strong>96+ fonti RSS/Atom IT &amp; EN</strong>, rassegna <strong>Top 10 delle 06:00</strong>,
+        lettura offline e un algoritmo trasparente che non lascia mai il tuo smartphone.
+      </p>
+
+      <!-- Real SwipePress Flutter Screenshots Strip -->
+      <div class="screens-strip" role="region" aria-label="Anteprima schermate SwipePress">
+        <figure class="screen-shot">
+          <img src="assets/screens/01_per_te.png" alt="SwipePress feed verticale Per Te" loading="lazy" />
+          <figcaption>Feed Per Te</figcaption>
+        </figure>
+        <figure class="screen-shot">
+          <img src="assets/screens/02_top10_mattina.png" alt="SwipePress rassegna Top 10 delle 06:00" loading="lazy" />
+          <figcaption>Top 10 · 06:00</figcaption>
+        </figure>
+        <figure class="screen-shot">
+          <img src="assets/screens/03_lettura_chiara.png" alt="SwipePress lettura chiara offline" loading="lazy" />
+          <figcaption>Lettura chiara</figcaption>
+        </figure>
+        <figure class="screen-shot">
+          <img src="assets/screens/04_catalogo_fonti.png" alt="SwipePress catalogo 96+ fonti RSS" loading="lazy" />
+          <figcaption>96+ Fonti RSS</figcaption>
+        </figure>
+        <figure class="screen-shot">
+          <img src="assets/screens/05_salvati_offline.png" alt="SwipePress articoli salvati offline" loading="lazy" />
+          <figcaption>Salvati offline</figcaption>
+        </figure>
+        <figure class="screen-shot">
+          <img src="assets/screens/06_privacy_algoritmo.png" alt="SwipePress algoritmo locale trasparente" loading="lazy" />
+          <figcaption>Algoritmo locale</figcaption>
+        </figure>
+      </div>
+
+      <!-- Primary & Beta CTAs -->
+      <div class="cta-stack">
+        <a
+          class="btn btn-primary"
+          href="https://play.google.com/store/apps/details?id=com.oxygrp.swipepress"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="btn-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1zm12.3 12.4-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.5 0 2.1l-3.6 2-.1-.1zM12.9 12.1 4.4 20.6c.4.3 1 .3 1.7-.1l9.8-5.6-3-2.8zm0-.2 3-2.8L6.1 3.5c-.7-.4-1.3-.4-1.7-.1l8.5 8.5z"/>
+          </svg>
+          <span>Apri SwipePress su Google Play</span>
+          <span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <button class="btn btn-secondary" id="open-beta-btn" type="button" aria-expanded="false" aria-controls="beta-panel">
+          <span class="beta-dot" aria-hidden="true"></span>
+          <span>Richiedi accesso Beta Android (Early Adopter)</span>
+          <span class="btn-arrow" id="beta-chevron" aria-hidden="true">↓</span>
+        </button>
+      </div>
+
+      <!-- Expandable Closed Beta Drawer -->
+      <div id="beta-panel" class="beta-panel" hidden>
+        <p class="beta-note">
+          Vuoi provare <strong>SwipePress</strong> in anteprima su Android e ottenere il badge <strong>Early Adopter</strong>?
+          Inserisci l'email del tuo account Google Play: apriremo subito la richiesta precompilata (o potrai copiarla in 1 tap).
+        </p>
+        <form id="beta-form" class="beta-form">
+          <label for="beta-email" class="sr-only">Email Google Play</label>
+          <input
+            id="beta-email"
+            type="email"
+            required
+            placeholder="La tua email Google Play (es. nome@gmail.com)"
+            autocomplete="email"
+          />
+          <div class="beta-actions">
+            <button type="submit" class="btn btn-primary btn-sm">Invia richiesta via email</button>
+            <button type="button" id="copy-beta-btn" class="btn btn-ghost btn-sm">Copia email studio</button>
+          </div>
+          <p id="beta-feedback" class="beta-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <!-- Sub-links for SwipePress Legal -->
+      <div class="mini-links">
+        <a href="https://swipepress.netlify.app/privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://swipepress.netlify.app/terms.html" target="_blank" rel="noopener noreferrer">Termini</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://swipepress.netlify.app/" target="_blank" rel="noopener noreferrer">Hub Legale</a>
+      </div>
+    </section>
+
+    <!-- Studio Links -->
+    <section class="links-list" aria-label="Collegamenti OxyGrp">
+      <a class="link-card" href="https://instagram.com/oxygrp" target="_blank" rel="noopener noreferrer">
+        <div class="link-icon icon-ig" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </div>
+        <div class="link-body">
+          <span class="link-title">Instagram · @oxygrp</span>
+          <span class="link-sub">Reel di lancio, novità e dietro le quinte</span>
+        </div>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="https://github.com/OxyGrp" target="_blank" rel="noopener noreferrer">
+        <div class="link-icon icon-gh" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
+          </svg>
+        </div>
+        <div class="link-body">
+          <span class="link-title">GitHub · OxyGrp</span>
+          <span class="link-sub">Progetti, release e documentazione tecnica</span>
+        </div>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="mailto:vittoriopescatore3@gmail.com?subject=Contatto%20OxyGrp">
+        <div class="link-icon icon-mail" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </div>
+        <div class="link-body">
+          <span class="link-title">Scrivici · Proponi una fonte o un'idea</span>
+          <span class="link-sub">Feedback, segnalazioni e collaborazioni</span>
+        </div>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <!-- Studio Roadmap Teaser (Evergreen for future apps) -->
+    <section class="card roadmap-card" aria-label="Prossime app OxyGrp">
+      <div class="roadmap-badge">IN ARRIVO</div>
+      <p class="roadmap-text">
+        Stiamo progettando nuove app minimaliste e privacy-first per l'uso quotidiano.
+        Segui <strong>@oxygrp</strong> su Instagram per scoprire i prossimi lanci.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year">2026</span> OxyGrp · Costruito con cura in Italia.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
